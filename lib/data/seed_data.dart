@@ -34,10 +34,10 @@ const pantryCategories = [
 ];
 
 final pantryItems = <PantryItem>[
-  const PantryItem(id: '1', categoryId: 'spices', name: 'MixMasala', quantity: 2, price: 3.5),
-  const PantryItem(id: '2', categoryId: 'spices', name: 'Black Pepper', quantity: 1, price: 4.2),
-  const PantryItem(id: '3', categoryId: 'canned', name: 'Baked Beans', quantity: 4, price: 2.8),
-  const PantryItem(id: '4', categoryId: 'snacks', name: 'Simba Chips', quantity: 3, price: 1.9),
-  const PantryItem(id: '5', categoryId: 'drinks', name: 'Coca-cola 2L', quantity: 2, price: 2.5),
+  const PantryItem(id: '1', categoryId: 'spices', name: 'MixMasala', quantity: 2, price: 30.00),
+  const PantryItem(id: '2', categoryId: 'spices', name: 'Black Pepper', quantity: 1, price: 6.00),
+  const PantryItem(id: '3', categoryId: 'canned', name: 'Baked Beans', quantity: 4, price: 45.00),
+  const PantryItem(id: '4', categoryId: 'snacks', name: 'Simba Chips', quantity: 3, price: 30.00),
+  const PantryItem(id: '5', categoryId: 'drinks', name: 'Coca-cola 2L', quantity: 2, price: 28.00),
 ];
 
